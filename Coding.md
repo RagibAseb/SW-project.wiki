@@ -2,7 +2,7 @@
 
 HTML is the standard markup language for Web pages.
 A demo code for HTML
-`' <!DOCTYPE html>
+`<!--  <!DOCTYPE html>
 <html>
 <head>
 <title>Page Title</title>
@@ -13,4 +13,4 @@ A demo code for HTML
 <p>This is a paragraph.</p>
 
 </body>
-</html> '`
+</html>  -->`
