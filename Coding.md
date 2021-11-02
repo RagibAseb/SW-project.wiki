@@ -2,15 +2,4 @@
 
 HTML is the standard markup language for Web pages.
 A demo code for HTML
-`<!--  <!DOCTYPE html>
-<html>
-<head>
-<title>Page Title</title>
-</head>
-<body>
-
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
-
-</body>
-</html>  -->`
+![demo code](https://henryegloff.com/media/How-to-Code-a-Basic-Webpage-Using-HTML-Tutorial-2.jpg)
